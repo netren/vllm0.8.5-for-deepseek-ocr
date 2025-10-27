@@ -2679,7 +2679,7 @@ def is_torch_equal_or_newer(target: str) -> bool:
     """Check if the installed torch version is >= the target version.
 
     Args:
-        target: a version string, like "2.6.0".
+        target: a version string, like "2.8.0".
 
     Returns:
         Whether the condition meets.
